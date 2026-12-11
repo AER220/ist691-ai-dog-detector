@@ -1,9 +1,19 @@
 # Real or Rendered? Detecting AI-Generated Dog Images Under Social-Media Compression
 
+**Live Demo:** [Try our AI Dog Image Detector on Hugging Face](https://huggingface.co/spaces/Edouardagbor/ist691-ai-dog-detector)
+
 **IST 691: Deep Learning in Practice (Fall 2026)**
 Syracuse University, School of Information Studies (iSchool)
 **Instructor:** Michael C. Mulligan
 **Group 1**
+
+## Live Demo
+
+Anyone can try our detector in the browser, with no install needed: **[huggingface.co/spaces/Edouardagbor/ist691-ai-dog-detector](https://huggingface.co/spaces/Edouardagbor/ist691-ai-dog-detector)**
+
+[![Live Hugging Face Space running the AI golden puppy example, flagged as AI-Generated with a Grad-CAM heatmap](assets/charts/hf_space_demo.png)](https://huggingface.co/spaces/Edouardagbor/ist691-ai-dog-detector)
+
+*Our live demo on Hugging Face, checking one of the bundled AI-generated golden puppy examples with ResNet-50. The app gives a verdict ("AI-Generated Dog Image"), a probability bar, and a Grad-CAM heatmap showing where the model looked. Visitors can switch between our two trained checkpoints, ResNet-50 and EfficientNet-B0, turn on the marketplace compression toggle to see how the result changes after a scam-style compression pass, and pick from six example photos (four real, two AI-generated).*
 
 ## Team
 
@@ -159,6 +169,10 @@ Note: some text cells in the notebooks still say IST 692, and notebook 02 refers
 ## Presentation slides
 
 - [Slide deck (PDF)](docs/IST691_Group1_AI_Dog_Detector_Slides.pdf)
+
+## Live demo link
+
+- [Hugging Face Space: IST 691 AI Dog Image Detector](https://huggingface.co/spaces/Edouardagbor/ist691-ai-dog-detector)
 
 ## Raw results
 
