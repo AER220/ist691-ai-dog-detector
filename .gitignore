@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+build/
+dist/
+.pytest_cache/
+# Jupyter
+.ipynb_checkpoints/
+# Data and model files (large, kept in Google Drive)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+# macOS
+.DS_Store
+._*
+# Linux
+*~
+.directory
+.Trash-*
+# Editors
+.vscode/
+.idea/
