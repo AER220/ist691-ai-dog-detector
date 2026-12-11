@@ -7,7 +7,7 @@ Syracuse University, School of Information Studies (iSchool)
 
 ## Team
 
-1. Edouard Agbor
+1. Edouard Agbor (Team Project Lead)
 2. Cheikh Fall
 3. Kyle Smith
 4. Marcus Johnson
@@ -141,8 +141,6 @@ ist691-ai-dog-detector/
 ├── assets/
 │   └── charts/                                 # figures used in this README
 └── docs/
-    ├── IST691_Group1_AI_Dog_Detector_Report.pdf
-    ├── IST691_Group1_AI_Dog_Detector_Slides.pptx
     └── IST691_Group1_AI_Dog_Detector_Slides.pdf
 ```
 
@@ -158,10 +156,8 @@ We built both notebooks to run in Google Colab. The notebooks save their data an
 
 Note: some text cells in the notebooks still say IST 692, and notebook 02 refers to itself as `AI_Dog_Detector.ipynb`. The code and steps are the ones we used for this project.
 
-## Report and slides
+## Presentation slides
 
-- [Project report (PDF)](docs/IST691_Group1_AI_Dog_Detector_Report.pdf)
-- [Slide deck (PowerPoint)](docs/IST691_Group1_AI_Dog_Detector_Slides.pptx)
 - [Slide deck (PDF)](docs/IST691_Group1_AI_Dog_Detector_Slides.pdf)
 
 ## Raw results
