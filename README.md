@@ -40,6 +40,8 @@ So our question was not only "can a model tell real dogs from AI dogs?" but also
 
 ## Dataset
 
+Our AI-generated images (6,620 images from Stable Diffusion 1.5, SDXL and SDXL-Turbo, with the prompts and seeds we used) are published on Hugging Face: [Edouardagbor/ist691-ai-dog-detector-dataset](https://huggingface.co/datasets/Edouardagbor/ist691-ai-dog-detector-dataset). We did not publish the real Stanford Dogs photos because of their licensing.
+
 We checked that real and AI images have the same mix of shapes, so orientation is not a shortcut.
 
 | Orientation | Real | AI |
